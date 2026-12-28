@@ -1,0 +1,10 @@
+CAUGHT	don't know taken out of the base	planted	failed checks: 4 (tiny Finance and insurance: improved; tiny Finance and insurance: worsened; tiny Finance and insurance: dont_know)
+CAUGHT	weights ignored	planted	failed checks: 7 (tiny Finance and insurance: improved; tiny Finance and insurance: worsened; tiny Finance and insurance: dont_know)
+CAUGHT	non-users let in: every worker in a firm that uses AI	planted	failed checks: 4 (tiny file runs; tiny + blank user runs; fake file runs)
+CAUGHT	non-users let in: codes 6 and 8 counted as users	planted	failed checks: 6 (tiny Finance and insurance: n AI users; tiny Finance and insurance: blank answers among users; tiny + blank user: blank answers dropped)
+CAUGHT	improved = improved a lot only	planted	failed checks: 3 (tiny Finance and insurance: improved; tiny Manufacturing: improved; tiny + blank user: improved unchanged)
+CAUGHT	countries pooled equally	planted	failed checks: 18 (tiny Finance and insurance: improved; tiny Finance and insurance: worsened; tiny Finance and insurance: dont_know)
+CAUGHT	users with a blank answer kept in the base (added at the second check)	planted	failed checks: 1 (tiny + blank user: improved unchanged)
+CAUGHT	pooling cell keyed on country only (added at the second check)	planted	failed checks: 8 (pooling: weighted share of country 3 in sector 1; pooling: weighted share of country 3 in sector 2; pooling: weighted share of country 4 in sector 1)
+CAUGHT	sectors swapped	planted	failed checks: 14 (tiny Finance and insurance: n AI users; tiny Finance and insurance: improved; tiny Finance and insurance: worsened)
+9 of 9 planted errors caught

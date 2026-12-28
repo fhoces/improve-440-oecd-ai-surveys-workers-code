@@ -1,0 +1,9 @@
+choice	value	place in the paper
+ai_user_codes	[1, 2, 3, 4, 5]	footnote 7 p. 32; Q019 rule p. 105; note of Figure 2.5 p. 30
+dont_know_in_base	true	Figure 3.3 p. 36: bars include a Don't know segment; panel n is all AI users
+weight_mode	"file"	p. 22: weights by age, gender and education to official statistics; procedure in a technical report not found
+pooling	"sample_size"	Table 2.1 p. 22 to 23: weighted share of each country equals its raw share
+blank_policy	"drop_and_report"	not stated; Q032 is single coded in Annex A
+rounding	"whole percent, half up"	text p. 32 and p. 35 prints whole percents
+improved	codes [1, 2]	p. 35, 'either by a little or by a lot'; Q032 in Annex A
+worsened	codes [3, 4]	Q032 in Annex A

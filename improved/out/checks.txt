@@ -1,0 +1,38 @@
+PASS	tiny Finance and insurance: n AI users	ours 4	target 4
+PASS	tiny Finance and insurance: blank answers among users	ours 0	target 0
+PASS	tiny Finance and insurance: improved	ours 0.516129	target 0.516129
+PASS	tiny Finance and insurance: worsened	ours 0.161290	target 0.161290
+PASS	tiny Finance and insurance: no_effect	ours 0.000000	target 0.000000
+PASS	tiny Finance and insurance: dont_know	ours 0.322581	target 0.322581
+PASS	tiny Manufacturing: n AI users	ours 3	target 3
+PASS	tiny Manufacturing: blank answers among users	ours 0	target 0
+PASS	tiny Manufacturing: improved	ours 0.250000	target 0.250000
+PASS	tiny Manufacturing: worsened	ours 0.500000	target 0.500000
+PASS	tiny Manufacturing: no_effect	ours 0.250000	target 0.250000
+PASS	tiny Manufacturing: dont_know	ours 0.000000	target 0.000000
+PASS	tiny + blank user: blank answers dropped	ours 1	target 1
+PASS	tiny + blank user: improved unchanged	ours 0.516129	target 0.516129
+PASS	rounding 0.785	ours 79	target 79
+PASS	rounding 0.7849	ours 78	target 78
+PASS	fake file rows (Table 2.1 total)	ours 5334	target 5334
+PASS	fake Finance and insurance: n AI users	ours 1231	target 1231
+PASS	fake Manufacturing: n AI users	ours 912	target 912
+PASS	pooling: weighted share of country 1 in sector 1	ours 12.7	target 12.7
+PASS	pooling: weighted share of country 1 in sector 2	ours 15.2	target 15.2
+PASS	pooling: weighted share of country 2 in sector 1	ours 16.1	target 16.1
+PASS	pooling: weighted share of country 2 in sector 2	ours 15.3	target 15.3
+PASS	pooling: weighted share of country 7 in sector 1	ours 15.3	target 15.3
+PASS	pooling: weighted share of country 7 in sector 2	ours 14.9	target 14.9
+PASS	pooling: weighted share of country 3 in sector 1	ours 16.3	target 16.3
+PASS	pooling: weighted share of country 3 in sector 2	ours 15.4	target 15.4
+PASS	pooling: weighted share of country 4 in sector 1	ours 8.1	target 8.1
+PASS	pooling: weighted share of country 4 in sector 2	ours 8.4	target 8.4
+PASS	pooling: weighted share of country 5 in sector 1	ours 15.7	target 15.7
+PASS	pooling: weighted share of country 5 in sector 2	ours 15.4	target 15.4
+PASS	pooling: weighted share of country 6 in sector 1	ours 15.7	target 15.7
+PASS	pooling: weighted share of country 6 in sector 2	ours 15.4	target 15.4
+PASS	rake: largest gap to margins	ours 5.41e-12	target < 1e-6
+PASS	stop on missing input file	ours exit 2: STOP: input file not found: workers.csv	target exit 2 with STOP
+PASS	stop on missing weight column	ours exit 2: STOP: columns missing from the input file: weight	target exit 2 with STOP
+PASS	stop on user flag that differs from aiuser	ours exit 2: STOP: user flag differs from the file's aiuser column in 1 rows	target exit 2 with STOP
+37 of 37 checks passed

@@ -1,0 +1,96 @@
+{
+  "_note": "Every open choice of the build, with its place in the paper (Lane, Williams and Broecke 2023, OECD SEM Working Paper 288). Change a value here, never in the code.",
+  "input_file": "workers.csv",
+  "columns": {
+    "_place": "Annex A, worker questionnaire, p. 99 to 106 and Q032 on p. 111. The names of the real file are not known: map them here.",
+    "id": "respid",
+    "country": "country",
+    "sector": "sector",
+    "adoption": "adoption",
+    "how": {
+      "1": "how_1",
+      "2": "how_2",
+      "3": "how_3",
+      "4": "how_4",
+      "5": "how_5",
+      "6": "how_6",
+      "8": "how_8"
+    },
+    "aiuser": "aiuser",
+    "performance": "impactperformanceuser",
+    "weight": "weight",
+    "age": "employeeagecat2",
+    "gender": "gender",
+    "education": "education"
+  },
+  "codes": {
+    "_place": "Annex A: Q001 country, Q007 sector, Q013 adoption, Q019 aiuser, Q032 performance",
+    "sector": {
+      "1": "Finance and insurance",
+      "2": "Manufacturing"
+    },
+    "adoption_yes": 1,
+    "aiuser_yes": 1,
+    "performance_improved": [
+      1,
+      2
+    ],
+    "performance_worsened": [
+      3,
+      4
+    ],
+    "performance_no_effect": [
+      5
+    ],
+    "performance_dont_know": [
+      8
+    ]
+  },
+  "ai_user_codes": {
+    "value": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "place": "footnote 7 p. 32; Q019 rule p. 105; note of Figure 2.5 p. 30",
+    "options": "[1,2,3,4,5] (paper) or [1] (works with AI only)"
+  },
+  "dont_know_in_base": {
+    "value": true,
+    "place": "Figure 3.3 p. 36: bars include a Don't know segment; panel n is all AI users",
+    "options": "true or false"
+  },
+  "weight_mode": {
+    "value": "file",
+    "place": "p. 22: weights by age, gender and education to official statistics; procedure in a technical report not found",
+    "options": "file, none, rake"
+  },
+  "rake": {
+    "variables": [
+      "age",
+      "gender",
+      "education"
+    ],
+    "margins_file": "margins.tsv",
+    "iterations": 200,
+    "tolerance": 1e-10,
+    "place": "p. 22, variables named; targets not published",
+    "empty_category": "a margin category with no respondent in a country and sector cell is dropped and the other targets rescaled to sum to one (not stated in the paper)"
+  },
+  "pooling": {
+    "value": "sample_size",
+    "place": "Table 2.1 p. 22 to 23: weighted share of each country equals its raw share",
+    "options": "sample_size or equal"
+  },
+  "blank_policy": {
+    "value": "drop_and_report",
+    "place": "not stated; Q032 is single coded in Annex A",
+    "options": "drop_and_report or stop"
+  },
+  "rounding": {
+    "value": "whole percent, half up",
+    "place": "text p. 32 and p. 35 prints whole percents"
+  }
+}

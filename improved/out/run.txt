@@ -1,0 +1,3 @@
+rows read: 5334
+sector Finance and insurance: 1231 AI users, 0 blank answers dropped
+sector Manufacturing: 912 AI users, 0 blank answers dropped

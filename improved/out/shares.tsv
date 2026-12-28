@@ -1,0 +1,3 @@
+sector	n_ai_users	n_base	n_blank_dropped	improved	worsened	no_effect	dont_know	code_1	code_2	code_3	code_4	code_5	code_8	improved_pct	worsened_pct	no_effect_pct	dont_know_pct
+Finance and insurance	1231	1231	0	0.725466	0.086793	0.134925	0.052816	0.310990	0.414476	0.060468	0.026325	0.134925	0.052816	73	9	13	5
+Manufacturing	912	912	0	0.724864	0.098522	0.131335	0.045279	0.331776	0.393088	0.078774	0.019748	0.131335	0.045279	72	10	13	5
