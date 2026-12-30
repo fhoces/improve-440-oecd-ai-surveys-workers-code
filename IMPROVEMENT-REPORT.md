@@ -5,8 +5,8 @@
 | Study | The impact of AI on the workplace: Main findings from the OECD AI surveys of employers and workers |
 | Authors | Marguerita Lane, Morgan Williams and Stijn Broecke, 2023 |
 | Version used | OECD Social, Employment and Migration Working Paper No. 288, published 27 March 2023, https://doi.org/10.1787/ea0a0fe1-en |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code for the chain to the main result, written from the paper; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code for the chain to the main result, written from the paper; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.10 dollars at API list prices: 2.29 for the searches, the code and its checks and 1.81 for the second check and this repository |
