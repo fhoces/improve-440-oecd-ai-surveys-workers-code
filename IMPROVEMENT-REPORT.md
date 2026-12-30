@@ -61,3 +61,7 @@ Python 3.11 with pandas 2.2 and numpy 1.26. From the folder `improved/`:
 - `improved/inputs/SOURCES.tsv`: the one input, the worker survey file, and where access is asked for.
 - `improved/test/`: `tiny.csv` and `tiny-expected.tsv` (made up, by hand), `make_fake.py`, `run_tests.py`, `plant_errors.py`.
 - `improved/out/`: `checks.txt`, `planted.txt`, `choices.tsv`, and the shares of the made-up file (`shares.tsv`, `run.txt`), which are not results of the study.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
